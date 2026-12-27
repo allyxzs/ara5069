@@ -1,0 +1,10 @@
+name: ara5069
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Webcomics Curator — webcomics curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5069, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5069:
+    main: src/main.cr
